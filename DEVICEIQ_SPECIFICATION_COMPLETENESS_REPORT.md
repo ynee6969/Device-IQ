@@ -1,6 +1,6 @@
 # DeviceIQ Specification Completeness Report
 
-Generated: 2026-11-27T18:04:51+08:00
+Generated: 2026-12-07T10:08:04+00:00
 
 > Research status only. The workbook and catalog are provisional research inputs, not a complete or fully verified census of Philippine releases.
 
@@ -27,8 +27,8 @@ Generated: 2026-11-27T18:04:51+08:00
 | Manually reviewed price candidates | 126 |
 | Assessment coverage | 38.70% |
 | Verified coverage | 33.34% |
-| Candidate field observations | 5883 |
-| Candidate prices | 522 |
+| Candidate field observations | 1836 |
+| Candidate prices | 195 |
 | Candidate source links | 203 |
 | Image-matched models | 52 |
 | Models with image unavailable | 404 |
@@ -47,12 +47,12 @@ Assessment coverage = fields with a reviewed status / applicable field rows. Ver
 
 ## Collection snapshot (candidate evidence, not verified facts)
 
-- Snapshot timestamp: `2026-11-26T12:43:51+08:00`.
-- Fetch attempts: 265; successful page extractions: 223.
-- Extracted pages by source type: `{'independent_ph_reference': 204, 'official': 19}`; extracted models by source type: `{'independent_ph_reference': 204, 'official': 19}`.
-- Fetch attempts by category: `{'smartphones': 192, 'tablets': 55, 'laptops': 18}`; unsuccessful attempts by category: `{'smartphones': 15, 'tablets': 9, 'laptops': 18}`.
-- Candidate field observations by source type: `{'independent_ph_reference': 6135, 'independent_ph_launch_source': 4, 'manufacturer_global_specification': 2, 'automated_source_candidate': 144, 'local_technology_publication': 6, 'manufacturer_primary_philippines': 2, 'secondary_philippines': 4, 'official': 144}`.
-- Candidate prices: 522; discovery links: 203.
+- Snapshot timestamp: `2026-12-07T10:05:42.125Z`.
+- Fetch attempts: 120; successful page extractions: 79.
+- Extracted pages by source type: `{'independent_ph_reference': 60, 'official': 19}`; extracted models by source type: `{'independent_ph_reference': 60, 'official': 19}`.
+- Fetch attempts by category: `{'smartphones': 78, 'tablets': 24, 'laptops': 18}`; unsuccessful attempts by category: `{'tablets': 9, 'laptops': 18, 'smartphones': 14}`.
+- Candidate field observations by source type: `{'independent_ph_reference': 1761, 'independent_ph_launch_source': 4, 'manufacturer_global_specification': 2, 'automated_source_candidate': 40, 'official': 144, 'local_technology_publication': 2}`.
+- Candidate prices: 195; discovery links: 203.
 - Source observations are promoted only when the fetched page passes an exact-model check and the field is safe to share across configurations. Unmatched, conflicting, variant-specific, price, and Philippine-availability claims remain candidates until reviewed.
 - 18041 applicable fields remain pending because no sufficiently matched source was recorded, a source does not establish the exact variant/region, or the available result is still only a candidate. A blank is not treated as zero or as a negative specification.
 
